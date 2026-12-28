@@ -690,30 +690,6 @@ class _AboutSection extends StatelessWidget {
           Text(p, style: theme.body(size: 17)),
           const SizedBox(height: 14),
         ],
-        const SizedBox(height: 10),
-        Wrap(
-          spacing: 12,
-          runSpacing: 12,
-          children: [
-            PillButton(
-              label: 'LinkedIn',
-              icon: FontAwesomeIcons.linkedinIn,
-              filled: false,
-              onPressed: () => openLink(PortfolioData.linkedinUrl),
-            ),
-            PillButton(
-              label: 'GitHub',
-              icon: FontAwesomeIcons.github,
-              filled: false,
-              onPressed: () => openLink(PortfolioData.githubUrl),
-            ),
-            PillButton(
-              label: 'Download CV',
-              icon: Icons.file_download_outlined,
-              onPressed: openCv,
-            ),
-          ],
-        ),
       ],
     );
 

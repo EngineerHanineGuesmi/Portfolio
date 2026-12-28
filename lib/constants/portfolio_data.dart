@@ -255,11 +255,11 @@ class PortfolioData {
   ];
 
   static const about = [
-    "Hello! I'm Hanine, a Mobile Engineer with 5 years of experience in Flutter and "
-        'Kotlin, based in Tunisia and open to relocation.',
-    'I build scalable, high-performance apps with Clean Architecture, with solid '
-        'experience in API integration and Agile/Scrum teams. I care about code quality, '
-        'maintainability and interfaces that feel effortless to use.',
+    "Hello! I'm Hanine. I started building mobile apps in 2021, and since then I've worked on "
+        'e-learning, fintech, restaurant, e-commerce and social apps, in teams and solo.',
+    'I like owning a feature from the first idea to the store release: planning it with '
+        'designers and product owners, connecting the APIs, testing it, and following up on '
+        'crashes once people are using it.',
   ];
 
   static const skills = [
