@@ -100,6 +100,7 @@ class PortfolioData {
       metrics: [Metric('100K+', 'Downloads'), Metric('1st', 'Tunisian e-learning app')],
       playUrl:
           'https://play.google.com/store/apps/details?id=com.softylines.takiacademy&hl=en',
+      appStoreUrl: 'https://apps.apple.com/tn/app/takiacademy/id6792748551',
     ),
     Project(
       name: 'BinYdik',
@@ -149,7 +150,7 @@ class PortfolioData {
       tech: 'Flutter · FCM · WebRTC · Socket.IO · Stripe',
       icon: Icons.sports_soccer_rounded,
       playUrl:
-          'https://play.google.com/store/apps/details?id=com.linkefoot.linkefootApp&hl=fr',
+          'https://play.google.com/store/apps/details?id=com.linkefoot.linkefootApp&hl=en',
     ),
   ];
 
@@ -167,19 +168,32 @@ class PortfolioData {
     Project(
       name: 'Sultan',
       category: 'Online grocery store',
-      description: 'Grocery shopping with payments, maps and rich media, on both stores.',
+      description:
+          'A grocery store app for Turkish and Oriental products, with online payments and maps.',
       tags: [],
       tech: 'Flutter · FCM · Stripe · Google Maps · Animations',
       icon: Icons.shopping_basket_rounded,
+      playUrl: 'https://play.google.com/store/apps/details?id=com.epicerie_sultan.app&hl=en',
     ),
     Project(
-      name: 'Chichkhan & Boritos',
-      category: 'Restaurant management',
-      description: 'Two restaurant apps: a delivery app and an admin app.',
+      name: 'Chichkhan',
+      category: 'Restaurant ordering & admin',
+      description:
+          'Browse the menu, customize an order, eat in or take away, and track it.',
       tags: [],
       tech: 'Flutter · FCM · Flavors · Geolocator',
       icon: Icons.restaurant_rounded,
-      playUrl: 'https://play.google.com/store/apps/details?id=com.chichkhan.app',
+      playUrl: 'https://play.google.com/store/apps/details?id=com.softylines.chichkhan&hl=en',
+    ),
+    Project(
+      name: 'Boritos',
+      category: 'Restaurant ordering · 1K+ downloads',
+      description:
+          'Order pizzas, tacos and burritos, choosing the ingredients, toppings and sauces.',
+      tags: [],
+      tech: 'Flutter · FCM · Flavors · Geolocator',
+      icon: Icons.lunch_dining_rounded,
+      playUrl: 'https://play.google.com/store/apps/details?id=com.digicoser.boritos&hl=en',
     ),
     Project(
       name: 'Taki Kids',
@@ -189,7 +203,7 @@ class PortfolioData {
       tags: [],
       tech: 'Kotlin · Animations · FCM · Room',
       icon: Icons.child_care_rounded,
-      playUrl: 'https://play.google.com/store/apps/details?id=com.softylines.takikids',
+      playUrl: 'https://play.google.com/store/apps/details?id=com.takiacademy.takiacademykids&hl=en',
     ),
     Project(
       name: 'Proxymabel',
