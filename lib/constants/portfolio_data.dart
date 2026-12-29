@@ -117,13 +117,16 @@ class PortfolioData {
     ),
     Project(
       name: 'mozn',
-      category: 'Financial intelligence',
+      category: 'Employee self-service portal',
       description:
-          'An advanced platform for financial intelligence, central to risk management and '
-          'fraud prevention, with Moyasar payment integration. Built as a Senior Software Engineer at NEO.',
-      tags: ['Flutter', 'Fintech', 'NEO'],
-      tech: 'Flutter · Analytics · Security · Moyasar',
-      icon: Icons.insights_rounded,
+          'One app for the working day: leave requests, payslips, attendance check-in, '
+          'tasks and HR documents. Built as a Senior Software Engineer at NEO.',
+      tags: ['Flutter', 'HR', 'NEO'],
+      tech: 'Flutter · iOS & Android',
+      icon: Icons.badge_rounded,
+      metrics: [Metric('2', 'App stores')],
+      playUrl: 'https://play.google.com/store/apps/details?id=mozn.app.com',
+      appStoreUrl: 'https://apps.apple.com/tn/app/mozn-employee/id6788262607',
     ),
     Project(
       name: 'Servini ERP',
@@ -155,10 +158,11 @@ class PortfolioData {
       name: 'gift4You',
       category: 'Digital gifting · NEO',
       description:
-          'A platform that boosts customer engagement and simplifies digital gifting.',
+          'Choose, personalize and send gifts and vouchers from different brands, in Arabic and English.',
       tags: [],
       tech: 'Flutter · UI/UX · REST APIs',
       icon: Icons.card_giftcard_rounded,
+      playUrl: 'https://play.google.com/store/apps/details?id=com.igots.gift',
     ),
     Project(
       name: 'Sultan',
@@ -224,8 +228,8 @@ class PortfolioData {
   static const jobs = [
     Job('Senior Software Engineer', 'NEO', 'Riyadh, Saudi Arabia · Remote', '04/2026 – Present', [
       'Full-time mobile app development with international teams on key enterprise projects.',
-      'Worked on mozn, a financial intelligence platform for risk management and fraud prevention, with Moyasar integration.',
-      'Contributed to gift4You, a platform that boosts customer engagement and simplifies digital gifting.',
+      'Worked on mozn, an employee portal for leave requests, payslips, attendance and tasks, live on Google Play and the App Store.',
+      'Contributed to gift4You, an app for sending personalized gifts and vouchers, live on Google Play.',
       'Built features for RMS (Resource Management System) to optimize resource allocation and efficiency.',
     ]),
     Job('Flutter Developer', 'Servini Solutions', 'Sousse, Tunisia', '02/2026 – Present', [
@@ -256,7 +260,7 @@ class PortfolioData {
 
   static const about = [
     "Hello! I'm Hanine. I started building mobile apps in 2021, and since then I've worked on "
-        'e-learning, fintech, restaurant, e-commerce and social apps, in teams and solo.',
+        'e-learning, HR, restaurant, e-commerce and social apps, in teams and solo.',
     'I like owning a feature from the first idea to the store release: planning it with '
         'designers and product owners, connecting the APIs, testing it, and following up on '
         'crashes once people are using it.',

@@ -118,7 +118,9 @@ class Eyebrow extends StatelessWidget {
             ),
           ),
           const SizedBox(width: 8),
-          Text(text.toUpperCase(), style: theme.caps(color: theme.colorScheme.primary)),
+          Flexible(
+            child: Text(text.toUpperCase(), style: theme.caps(color: theme.colorScheme.primary)),
+          ),
         ],
       ),
     );

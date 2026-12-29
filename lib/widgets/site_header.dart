@@ -39,9 +39,12 @@ class SiteHeader extends StatelessWidget implements PreferredSizeWidget {
       child: ContentWidth(
         child: Row(
           children: [
-            Brand(onTap: () => onSelect(0)),
-            const Spacer(),
+            if (narrow)
+              Expanded(child: _FittedBrand(onTap: () => onSelect(0)))
+            else
+              Brand(onTap: () => onSelect(0)),
             if (!narrow) ...[
+              const Spacer(),
               _NavPills(items: items, activeIndex: activeIndex, onSelect: onSelect),
               const Spacer(),
               const ThemeToggle(),
@@ -87,6 +90,18 @@ class Brand extends StatelessWidget {
       ),
     );
   }
+}
+
+/// Brand that shrinks on very narrow screens so the buttons beside it stay visible.
+class _FittedBrand extends StatelessWidget {
+  const _FittedBrand({this.onTap});
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) => Align(
+        alignment: Alignment.centerLeft,
+        child: FittedBox(fit: BoxFit.scaleDown, child: Brand(onTap: onTap)),
+      );
 }
 
 class _NavPills extends StatelessWidget {
@@ -179,8 +194,7 @@ class SiteDrawer extends StatelessWidget {
             children: [
               Row(
                 children: [
-                  const Brand(),
-                  const Spacer(),
+                  const Expanded(child: _FittedBrand()),
                   IconButton(
                     tooltip: 'Close menu',
                     icon: const Icon(Icons.close_rounded),

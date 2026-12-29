@@ -271,7 +271,7 @@ class _WorkSection extends StatelessWidget {
             title: [('Selected works ', false), ('& systems', true)],
             subtitle:
                 "Production apps I've designed, built and shipped, from e-learning at 100K+ "
-                'downloads to fintech and restaurant ERPs.',
+                'downloads to HR portals and restaurant ERPs.',
           ),
           const SizedBox(height: 48),
           for (var i = 0; i < PortfolioData.featuredProjects.length; i++) ...[
